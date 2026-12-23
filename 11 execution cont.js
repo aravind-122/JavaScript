@@ -9,7 +9,8 @@
 // }
 // example1()
 
-// EXAMPLE 2
+//!EXAMPLE 2
+
 // console.log("start")
 // function one(){
 //     var name1="mummy"
@@ -29,18 +30,34 @@
 // console.log("end")
 
 
-// !CLOSURES
+//! CLOSURES
 
 
-console.log("start")
-function outer(){
-    var a=10;
-    let b=20;
-    function inner(){
-        const c=30;
-        console.log(a+c)
+// console.log("start")
+// function outer(){
+//     var a=10;
+//     let b=20;
+//     function inner(){
+//         const c=30;
+//         console.log(a+c)
+//     }
+//     inner()
+// }
+// outer()
+// console.log("end")
+
+
+// EXMAPLE 
+
+console.log("start") 
+function counter(){
+    let count=0
+    return function(){
+        count++
+        console.log(count)
     }
-    inner()
 }
-outer()
+const increment=counter()
+increment()
+increment()
 console.log("end")
