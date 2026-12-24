@@ -1,6 +1,6 @@
 // EXECUTION CONTEXT
 
-// EXAMPLE 1
+//! EXAMPLE 1
 // var a =10;
 // let b =20;
 // function example1(){
@@ -47,7 +47,7 @@
 // console.log("end")
 
 
-// EXMAPLE 
+//! EXAMPLE 
 
 console.log("start") 
 function counter(){
