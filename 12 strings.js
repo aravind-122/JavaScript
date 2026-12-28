@@ -154,3 +154,24 @@
 // let iplTeams = "SRH RCB DC KKR"
 // console.log(iplTeams.split(" ")) //["SRH","RCB","DC","KKR"]
 // console.log(iplTeams.split("R")) //["S","H ","CB DC KK",""]
+
+
+// !11)STARTS WITH(SEARCH VALUE ,START INDEX)
+// CHECKS WEATHER THE GIVEN STRING WITH THE SEARCH VALUE OR NOT
+// IF IT STARTS WITH THE SEARCH VALUE IT RETURNS TRUE ELSE RETURNS FALSE
+
+let str11="good morning mummy"
+console.log(str11.startsWith("go"))//true
+console.log(str11.startsWith("m"))//false
+console.log(str11.startsWith("go",0))//true
+console.log(str11.startsWith("go",-100))//true
+
+
+
+// ! 12)ENDSWITH(SEARCH VALUE,LENGTH)
+let str12 ="bangaram"
+console.log(str12.endsWith("am"))//true
+console.log(str12.endsWith("ga"))//false
+console.log(str12.endsWith("gara",7))//true
+console.log(str12.endsWith("",-100))//true
+console.log(str12.endsWith("gara"-100))//false
