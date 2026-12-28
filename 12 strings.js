@@ -157,8 +157,10 @@
 
 
 // !11)STARTS WITH(SEARCH VALUE ,START INDEX)
-// CHECKS WEATHER THE GIVEN STRING WITH THE SEARCH VALUE OR NOT
-// IF IT STARTS WITH THE SEARCH VALUE IT RETURNS TRUE ELSE RETURNS FALSE
+// checks weather the given string starts with the search value or not
+// If it starts with the search value it returns true else returns false
+// negative index are treated as Zero.
+// default startIndex is considered as zero.
 
 let str11="good morning mummy"
 console.log(str11.startsWith("go"))//true
@@ -169,6 +171,10 @@ console.log(str11.startsWith("go",-100))//true
 
 
 // ! 12)ENDSWITH(SEARCH VALUE,LENGTH)
+// checks weather the given string ends with the search value or not
+// If it ends with the search value it returns true else returns false
+// negative length are treated as Zero.
+// default length depends upon the string length
 let str12 ="bangaram"
 console.log(str12.endsWith("am"))//true
 console.log(str12.endsWith("ga"))//false
