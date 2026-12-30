@@ -162,11 +162,11 @@
 // negative index are treated as Zero.
 // default startIndex is considered as zero.
 
-let str11="good morning mummy"
-console.log(str11.startsWith("go"))//true
-console.log(str11.startsWith("m"))//false
-console.log(str11.startsWith("go",0))//true
-console.log(str11.startsWith("go",-100))//true
+// let str11="good morning mummy"
+// console.log(str11.startsWith("go"))//true
+// console.log(str11.startsWith("m"))//false
+// console.log(str11.startsWith("go",0))//true
+// console.log(str11.startsWith("go",-100))//true
 
 
 
@@ -175,9 +175,9 @@ console.log(str11.startsWith("go",-100))//true
 // If it ends with the search value it returns true else returns false
 // negative length are treated as Zero.
 // default length depends upon the string length
-let str12 ="bangaram"
-console.log(str12.endsWith("am"))//true
-console.log(str12.endsWith("ga"))//false
-console.log(str12.endsWith("gara",7))//true
-console.log(str12.endsWith("",-100))//true
-console.log(str12.endsWith("gara"-100))//false
+// let str12 ="bangaram"
+// console.log(str12.endsWith("am"))//true
+// console.log(str12.endsWith("ga"))//false
+// console.log(str12.endsWith("gara",7))//true
+// console.log(str12.endsWith("",-100))//true
+// console.log(str12.endsWith("gara"-100))//false

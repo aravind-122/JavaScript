@@ -101,23 +101,24 @@ console.log(subjects) // ['Html', 'Python', 'Js']
 // checks weather the searchElement is present in the given original array or not.
 // returns true if the element is present else returns false.
 // supports negative indexing.
-let lunch = ["FriedRice", "WhiteRice", "Biryani", "CurdRice"]
-console.log(lunch.includes("Biryani")) //true
-console.log(lunch.includes("Egg")) //false
-console.log(lunch.includes("FriedRice", 2)) //false
-console.log(lunch.includes("Biryani", 2)) //true
-console.log(lunch.includes("Biryani", -3)) //true
-console.log(lunch.includes("Biryani", -1)) //false
+// let lunch = ["FriedRice", "WhiteRice", "Biryani", "CurdRice"]
+// console.log(lunch.includes("Biryani")) //true
+// console.log(lunch.includes("Egg")) //false
+// console.log(lunch.includes("FriedRice", 2)) //false
+// console.log(lunch.includes("Biryani", 2)) //true
+// console.log(lunch.includes("Biryani", -3)) //true
+// console.log(lunch.includes("Biryani", -1)) //false
 
 //!7)indexOf(searchElement,startIndex)
 // returns the index of the first occurence of the searchElement from the original Array.
 // if the element is present it returns index else returns -1
 // supports negative indexing.
-let distraction = ["Instagram", "Call", "Late", "Girls", "Call"];
-console.log(distraction.indexOf("Instagram")) //0
-console.log(distraction.indexOf("Call")) //1
-console.log(distraction.indexOf("Whatsapp")) //-1
-console.log(distraction.indexOf("Call", 2)) //4
-console.log(distraction.indexOf("Late", 3)) //-1
-console.log(distraction.indexOf("Late", -4)) //2
-console.log(distraction.indexOf("Late", -2)) //-1
+// let distraction = ["Instagram", "Call", "Late", "Girls", "Call"];
+// console.log(distraction.indexOf("Instagram")) //0
+// console.log(distraction.indexOf("Call")) //1
+// console.log(distraction.indexOf("Whatsapp")) //-1
+// console.log(distraction.indexOf("Call", 2)) //4
+// console.log(distraction.indexOf("Late", 3)) //-1
+// console.log(distraction.indexOf("Late", -4)) //2
+// console.log(distraction.indexOf("Late", -2)) //-1
+
