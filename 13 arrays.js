@@ -7,38 +7,38 @@
 //!Creation of an array
 
 //*1)Array Literal
-let trainers = ["Pavan", "Monty", "Ajit", "Deva"];
-console.log(trainers) //['Pavan', 'Monty', 'Ajit', 'Deva']
-console.log(typeof trainers) //object
+// let trainers = ["Pavan", "Monty", "Ajit", "Deva"];
+// console.log(trainers) //['Pavan', 'Monty', 'Ajit', 'Deva']
+// console.log(typeof trainers) //object
 
 //*2)Array Constructor
-let random = new Array("Hello", 19, true)
-console.log(random) // ['Hello', 19, true]
-console.log(typeof random) //object
+// let random = new Array("Hello", 19, true)
+// console.log(random) // ['Hello', 19, true]
+// console.log(typeof random) //object
 
 //!Accessing the elements of an array
 // using indexing.
 // index values starts from zero.
 // if the index value is equal to length or greater than the length it returns undefined.
 // [] doesnt support negative indexing.
-let breakfast = ["Dosa", "Idli", "Bonda", "Puri", "Vada"]
-console.log(breakfast[0]) //Dosa
-console.log(breakfast[3]) //Puri
-console.log(breakfast[5]) //undefined
-console.log(breakfast[-1]) //undefined
+// let breakfast = ["Dosa", "Idli", "Bonda", "Puri", "Vada"]
+// console.log(breakfast[0]) //Dosa
+// console.log(breakfast[3]) //Puri
+// console.log(breakfast[5]) //undefined
+// console.log(breakfast[-1]) //undefined
 
 //!Length
 // is a property used to determine the total number of elements present in an array.
-console.log(breakfast.length) //5
-console.log(breakfast[breakfast.length - 1]) //Vada
-console.log(breakfast[breakfast.length - 2]) //Puri
+// console.log(breakfast.length) //5
+// console.log(breakfast[breakfast.length - 1]) //Vada
+// console.log(breakfast[breakfast.length - 2]) //Puri
 
 //!Mutable?
 //Once created can be changed.
-let subjects = ["Html", "Css", "Js"];
-console.log(subjects) // ["Html", "Css", "Js"]
-subjects[1] = "Python"
-console.log(subjects) // ['Html', 'Python', 'Js']
+// let subjects = ["Html", "Css", "Js"];
+// console.log(subjects) // ["Html", "Css", "Js"]
+// subjects[1] = "Python"
+// console.log(subjects) // ['Html', 'Python', 'Js']
 
 //!Basic Methods
 // let reasonsForBeingLate = ["Bus", "Lift"]
@@ -171,35 +171,90 @@ console.log(subjects) // ['Html', 'Python', 'Js']
 //!1)forEach(fn(element,index,array))
 // itterates upon the array elements and perform a specific operartion.
 // it cannot return values if returned give undefined.
-let trainers = ["Monty", "Pavan", "Deva"]
-trainers.forEach((element,index,array) => {
-  console.log(element+" 💥")
-  console.log(element.toUpperCase())
-  console.log(element.length)
-  console.log(element[0])
-  console.log(index)
-  console.log(array)
-})
+// let trainers = ["Monty", "Pavan", "Deva"]
+// trainers.forEach((element,index,array) => {
+//   console.log(element+" 💥")
+//   console.log(element.toUpperCase())
+//   console.log(element.length)
+//   console.log(element[0])
+//   console.log(index)
+//   console.log(array)
+// })
 
-let forEachOutput = trainers.forEach((hero) => {
-  return `Namaste ${hero}`
-})
-console.log(forEachOutput)
+// let forEachOutput = trainers.forEach((hero) => {
+//   return `Namaste ${hero}`
+// })
+// console.log(forEachOutput)
 
 //!2)map(fn(element,index,array))
 // itterates upon the array elements and perform a specific operartion.
 // it returns an array of transformed elements
-trainers = ["Monty", "Pavan", "Deva"]
-trainers.map((element,index,array) => {
-  console.log(element+" 💥")
-  console.log(element.toUpperCase())
-  console.log(element.length)
-  console.log(element[0])
-  console.log(index)
-  console.log(array)
-})
+// trainers = ["Monty", "Pavan", "Deva"]
+// trainers.map((element,index,array) => {
+//   console.log(element+" 💥")
+//   console.log(element.toUpperCase())
+//   console.log(element.length)
+//   console.log(element[0])
+//   console.log(index)
+//   console.log(array)
+// })
 
-let mapOutput = trainers.map((hero) => {
-  return `Namaste ${hero}`
+// let mapOutput = trainers.map((hero) => {
+//   return `Namaste ${hero}`
+// })
+// console.log(mapOutput)
+
+
+//!3)filter(fn(element,index,array))
+// returns all the elements of an array that satisfy the condition.
+// if none of the elements satisfy the condition it returns empty array.
+// let marks = [15, 55, 35, 95, 65]
+// let filteredMarks = marks.filter((value) => {
+//   return value > 50
+// })
+// console.log(filteredMarks) //[55,95,65]
+
+//!4)find(fn(element,index,array))
+// returns first element that satisfy the condition.
+// if none of the elements satisfy the condition it returns undefined.
+// let findMarks = marks.find((value) => {
+//   return value > 60
+// })
+// console.log(findMarks) //95
+
+//!5)some(fn(element,index.array))
+// returns true if atleast one of the array element satisfy the condition
+// if none of the elements satisfy the condition it returns false.
+// let someOutput = marks.some((value) => {
+//   return value > 50
+// })
+// console.log(someOutput) //true
+
+//!6)every(fn(element,index.array))
+// returns true if all of the array element satisfy the condition else false
+// let everyOutput = marks.every((value) => {
+//   return value > 50
+// })
+// console.log(everyOutput) //false
+
+//!7)reduce(fn(accumulator,element,index,array),initialValue)
+// transforms entire array into a single value
+// let numbers = [1, 2, 3, 4, 5]
+// let output = numbers.reduce((sum,element,index,array) => {
+//   return sum+=element
+// },0)
+// console.log(output)
+
+//!8)sort(compareFn)
+// arranges the array elements in ascending order
+//*Note :
+// a-b => Ascending Order
+// b-a => Descending Order
+// --> If compareFunction returns a negative value, 'a' comes before 'b'.
+// --> If compareFunction returns a positive value, 'b' comes before 'a'.
+// --> If compareFunction returns 0, positions remain unchanged.
+let marks = [15, 55, 35, 100, 65]
+console.log(marks.sort((a, b) => a - b)); //[15,35,55,65,100]
+console.log(marks.sort((a, b) => b - a)); //[100, 65, 55, 35, 15]
 })
-console.log(mapOutput)
+console.log(output)
